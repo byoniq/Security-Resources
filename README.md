@@ -171,6 +171,7 @@ A curated collection of tools, scripts, and cheat sheets for penetration testing
 - [**OSINT Framework**](https://osintframework.com/) - Categorized directory of OSINT tools and techniques.
 - [**Recon-ng**](https://github.com/lanmaster53/recon-ng) - Web reconnaissance framework with pluggable modules.
 - [**SpiderFoot**](https://github.com/smicallef/spiderfoot) - Automated OSINT collection and relationship visualization.
+- [**UserSearch**](https://usersearch.com/) - Username, email and phone research with integrated premium data sources in one platform. Some username checks need no account; full access requires an account and premium data is paid.
 
 ---
 
